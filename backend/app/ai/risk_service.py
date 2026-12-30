@@ -8,7 +8,7 @@ supportive next step (see RiskAssessment.to_user_facing_dict()).
 This is an automated, heuristic support indicator only. It is explicitly
 not a diagnostic or predictive clinical tool.
 """
-
+ 
 HIGH_RISK_TERMS = ["kill myself", "end my life", "suicide", "hurt myself", "want to die", "no reason to live"]
 MODERATE_RISK_TERMS = ["hopeless", "can't cope", "cant cope", "worthless", "give up", "no one cares"]
 
